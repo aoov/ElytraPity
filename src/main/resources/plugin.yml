@@ -1,0 +1,4 @@
+name: ElytraPity
+version: '1.0'
+main: me.aov.elytraPity.ElytraPity
+api-version: '1.21'
